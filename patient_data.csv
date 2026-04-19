@@ -1,0 +1,16 @@
+patient_id,age,gender,disease,doctor,treatment_cost
+1,45,Male,Diabetes,Dr Shah,5000
+2,30,Female,Fever,Dr Patil,2000
+3,55,Male,Heart Disease,Dr Shah,20000
+4,22,Female,Flu,Dr Kulkarni,1500
+5,40,Male,Diabetes,Dr Shah,4500
+6,35,Female,Fever,Dr Patil,2500
+7,60,Male,Heart Disease,Dr Shah,22000
+8,28,Female,Flu,Dr Kulkarni,1800
+9,50,Male,Diabetes,Dr Mehta,5500
+10,33,Female,Typhoid,Dr Patil,6000
+11,47,Male,Diabetes,Dr Mehta,5200
+12,25,Female,Flu,Dr Kulkarni,1600
+13,65,Male,Heart Disease,Dr Shah,25000
+14,38,Female,Fever,Dr Patil,2300
+15,44,Male,Diabetes,Dr Mehta,4800
